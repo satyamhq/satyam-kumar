@@ -1,6 +1,6 @@
 # Hi, I’m Satyam Kumar
 
-I’m a first-year Computer Science Engineering student with a strong interest in software development, web technologies, and artificial intelligence.
+I’m a second-year Computer Science Engineering student with a strong interest in software development, web technologies, and artificial intelligence.
 
 I am building a solid foundation in programming and problem-solving through hands-on learning and real-world projects. My interests include front-end and back-end development, modern JavaScript frameworks, and writing clean, maintainable code.
 
